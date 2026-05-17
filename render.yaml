@@ -1,0 +1,9 @@
+services:
+  - type: worker
+    name: solana-gem-scanner-bot
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: BOT_TOKEN
+        value: 8888417434:AAEuWwJrX1kUjNnlBolrUxj2WKF1h-6obLo
